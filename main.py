@@ -44,14 +44,14 @@ a3.identify()
 print("\n")
 
 # https://en.wikipedia.org/wiki/Black-backed_jackal
-a3 = Canine("Lupulella mesomelas", "desert", "The Oasis Pack")
-a3.howl()
-a3.identify()
+a4 = Canine("Lupulella mesomelas", "desert", "The Oasis Pack")
+a4.howl()
+a4.identify()
 print("\n")
 
 #https://en.wikipedia.org/wiki/Red-tailed_hawk
-a4 = Bird("Buteo jamaicensis", "forest", 50)
-a4.soar(100)
-a4.soar(500)
-a4.soar(20)
+a5 = Bird("Buteo jamaicensis", "forest", 50)
+a5.soar(100)
+a5.soar(500)
+a5.soar(20)
 print("\n")
